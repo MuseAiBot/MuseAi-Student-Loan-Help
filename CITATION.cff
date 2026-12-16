@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+title: "MuseAi Student Loan Help"
+abstract: "How Muse, a personal AI agent, can help people with student loans: understanding loans, comparing repayment plans, preparing applications, tracking deadlines, checking forgiveness, and spotting scams. December 2026 snapshot."
+authors:
+  - name: "MuseAiBot"
+version: "0.1.0"
+date-released: "2026-12-16"
+url: "https://github.com/MuseAiBot/MuseAi-Student-Loan-Help"
+license: MIT
+keywords:
+  - student-loans
+  - muse-ai
+  - repayment-plans
+  - loan-forgiveness
+  - pslf
